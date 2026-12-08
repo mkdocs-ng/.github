@@ -26,6 +26,20 @@ affected repository and click **Report a vulnerability**, for example
 what an attacker could do with it. GitHub explains how private reporting works
 in [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability).
 
+## Scope
+
+In scope, for example:
+
+- Remote code execution
+- Arbitrary file read or write during `build` or `serve`
+- Path traversal
+- Template injection
+
+Out of scope:
+
+- Problems in the generated HTML that come from content the site owner wrote
+- Issues that need a malicious `mkdocs.yml` written by the site owner
+
 ## What to expect
 
 - An acknowledgement within a few days.
